@@ -151,7 +151,7 @@ thing: see the Tauri [code signing guide](https://v2.tauri.app/distribute/sign/)
 
 ## 🤝 Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## 📄 License
 
